@@ -2,7 +2,7 @@
 
 Code that pulls UFC odds, prediction-market trades and official results from [Tabularium](https://tabularium.markets): a REST API, daily Parquet files and an MCP server, all on one bout ID.
 
-Every example runs on the **free plan**: every official UFC result since 1993, plus every table for one full sample event, UFC 335 (`ufc:event:000002`). Make a key at https://tabularium.markets/sign-up (no card), then:
+Every example runs on the **free plan**: every official UFC result since 1993, plus one full sample event, UFC 335 (`ufc:event:000002`), with every row on its fights and markets. Make a key at https://tabularium.markets/sign-up (no card), then:
 
 ```bash
 export TABULARIUM_API_KEY=tab_...
@@ -22,6 +22,14 @@ python results_parquet.py   # every UFC bout since 1993 as one Parquet file, int
 | `splits` | Public betting splits, every change | Dec 17, 2026 |
 | `card`, `livestats`, `weighin` | Card changes, live fight stats, weigh-ins | Dec 17, 2026 |
 | `model` | One row per bout since 1993 with pre-fight features, ready to train on | 1993 |
+| `records` | Full pro records of nearly every UFC fighter, fights outside the UFC included | 1980 |
+| `medical` | Medical suspensions after fights, from lists published up to February 2023 | 2001 |
+| `news` | Links to MMA stories from nine outlets, each with the best time known for it; no article text | 2003 |
+| `card_history` | Every change editors made to a fight card on Wikipedia, to the second | 2006 |
+| `picks` | Who the writers at two MMA sites picked, bout by bout | 2008 |
+| `camps` | The gym each fighter was listed at around each bout | 2010 |
+| `attention` | Wikipedia page views of fighters and events, day by day | 2015 |
+| `business`, `venues` | Attendance, gate and disclosed pay; the city, altitude and time zone of every event | 1993 |
 
 Each dataset's page lists every table and column: https://tabularium.markets/datasets
 
