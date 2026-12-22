@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tabularium": {
+      "url": "https://api.tabularium.markets/mcp",
+      "headers": { "Authorization": "Bearer ${env:TABULARIUM_API_KEY}" }
+    }
+  }
+}
