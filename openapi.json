@@ -3,7 +3,7 @@
  "info": {
   "title": "Tabularium API",
   "version": "1.0.0",
-  "description": "UFC and MMA data for research: the full UFC record since 1993, sportsbook prices as they changed, public betting splits, prediction-market trades and books, live fight stats, card changes and weigh-ins.\n\nBulk history comes as daily Parquet and JSON Lines files (Flat files). Per-bout and per-market rows, price history (Prices), and the state of a bout or market at any moment (As-of) come as JSON.\n\nTimes are UTC. IDs are ours and stable: ufc:event:…, ufc:bout:…, ufc:fighter:…, mkt:…. Errors are RFC 9457 problem+json. The Free plan reads samples only: the core and coverage datasets in full, and one sample event, ufc:event:000002 (its bouts and markets with every row, and the daily files of 2026-12-12 and 2026-12-13). Pro and Team read the full history. Rate limits: 120 requests a minute per API key on Free, 600 requests a minute per API key on Pro, 1200 requests a minute per API key on Team. The catalog endpoints also answer without a key, up to 60 requests a minute per IP address. Every counted answer says where you stand in RateLimit-Limit, RateLimit-Remaining and RateLimit-Reset (seconds); past the limit the answer is 429 with Retry-After (seconds).",
+  "description": "UFC and MMA data for research: the full UFC record since 1993, sportsbook prices as they changed, public betting splits, prediction-market trades and books, live fight stats, card changes and weigh-ins. Also, collected once: fight-card edits on Wikipedia, news headlines, gyms, medical suspensions, full pro records, writers’ picks, Wikipedia page views, altitudes, gates and disclosed pay.\n\nBulk history comes as daily Parquet and JSON Lines files (Flat files). Per-bout and per-market rows, price history (Prices), and the state of a bout or market at any moment (As-of) come as JSON.\n\nTimes are UTC. IDs are ours and stable: ufc:event:…, ufc:bout:…, ufc:fighter:…, mkt:…. Errors are RFC 9457 problem+json. The Free plan reads samples only: the core and coverage datasets in full, and one sample event, ufc:event:000002 (its bouts and markets with every row, and the daily files of 2026-12-12 and 2026-12-13). Pro and Team read the full history. Rate limits: 120 requests a minute per API key on Free, 600 requests a minute per API key on Pro, 1200 requests a minute per API key on Team. The catalog endpoints also answer without a key, up to 60 requests a minute per IP address. Every counted answer says where you stand in RateLimit-Limit, RateLimit-Remaining and RateLimit-Reset (seconds); past the limit the answer is 429 with Retry-After (seconds).\n\nVersions: this is v1, and every address says so. Before a change that breaks it we publish a notice in the documentation, mark what is going away as deprecated here, and where we can keep the old behavior for a period before removing it.",
   "contact": {
    "name": "Tabularium",
    "url": "https://tabularium.markets/contact"
@@ -2671,7 +2671,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "listDatasets"
    }
   },
   "/v1/datasets/{dataset}": {
@@ -2686,6 +2687,7 @@
      }
     ],
     "summary": "One dataset",
+    "description": "A dataset of the catalog with its tables: what each one holds, whether it has files yet, and the days or years it covers.",
     "parameters": [
      {
       "schema": {
@@ -2822,7 +2824,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "getDataset"
    }
   },
   "/v1/datasets/{dataset}/tables/{table}": {
@@ -2837,6 +2840,7 @@
      }
     ],
     "summary": "One table: columns, keys, coverage",
+    "description": "Every column of a table with its type and meaning, the columns that make a row unique, what is known to be missing or wrong, and the days or years it covers.",
     "parameters": [
      {
       "schema": {
@@ -2982,7 +2986,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "getTable"
    }
   },
   "/v1/coverage": {
@@ -3181,7 +3186,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "getCoverage"
    }
   },
   "/v1/coverage/history": {
@@ -3372,7 +3378,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "getHistoryCoverage"
    }
   },
   "/v1/datasets/{dataset}/tables/{table}/files": {
@@ -3627,7 +3634,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "listTableFiles"
    }
   },
   "/v1/events": {
@@ -3867,7 +3875,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "listEvents"
    }
   },
   "/v1/events/{id}": {
@@ -4020,7 +4029,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "getEvent"
    }
   },
   "/v1/bouts": {
@@ -4260,7 +4270,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "listBouts"
    }
   },
   "/v1/bouts/{id}": {
@@ -4413,7 +4424,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "getBout"
    }
   },
   "/v1/bouts/{id}/rows/{dataset}/{table}": {
@@ -4644,7 +4656,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "getBoutRows"
    }
   },
   "/v1/bouts/{id}/prices": {
@@ -4905,7 +4918,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "getBoutPrices"
    }
   },
   "/v1/bouts/{id}/asof": {
@@ -5102,7 +5116,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "getBoutAsOf"
    }
   },
   "/v1/fighters": {
@@ -5327,7 +5342,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "listFighters"
    }
   },
   "/v1/fighters/{id}": {
@@ -5480,7 +5496,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "getFighter"
    }
   },
   "/v1/markets": {
@@ -5705,7 +5722,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "listMarkets"
    }
   },
   "/v1/markets/{id}": {
@@ -5858,7 +5876,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "getMarket"
    }
   },
   "/v1/markets/{id}/rows/{dataset}/{table}": {
@@ -6089,7 +6108,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "getMarketRows"
    }
   },
   "/v1/markets/{id}/prices": {
@@ -6338,7 +6358,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "getMarketPrices"
    }
   },
   "/v1/markets/{id}/asof": {
@@ -6535,7 +6556,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "getMarketAsOf"
    }
   },
   "/v1/account": {
@@ -6549,6 +6571,7 @@
      }
     ],
     "summary": "The signed-in account",
+    "description": "The plan of the signed-in account, its rate limit, how many keys it has, and where its subscription stands.",
     "responses": {
      "200": {
       "description": "Account",
@@ -6600,7 +6623,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "getAccount"
    },
    "delete": {
     "tags": [
@@ -6657,7 +6681,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "deleteAccount"
    }
   },
   "/v1/account/checkout": {
@@ -6753,7 +6778,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "startCheckout"
    }
   },
   "/v1/account/keys": {
@@ -6767,6 +6793,7 @@
      }
     ],
     "summary": "List API keys",
+    "description": "The keys of the signed-in account: name, first characters, when each was made and last used. The key itself is shown only once, when it is made.",
     "responses": {
      "200": {
       "description": "Keys, newest first; revoked ones included",
@@ -6818,7 +6845,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "listApiKeys"
    },
    "post": {
     "tags": [
@@ -6923,7 +6951,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "createApiKey"
    }
   },
   "/v1/account/keys/{key_id}": {
@@ -6937,6 +6966,7 @@
      }
     ],
     "summary": "Rename an API key",
+    "description": "Changes the name of a key. The key itself stays the same and keeps working.",
     "parameters": [
      {
       "schema": {
@@ -7030,7 +7060,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "renameApiKey"
    },
    "delete": {
     "tags": [
@@ -7105,7 +7136,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "revokeApiKey"
    }
   },
   "/v1/account/usage": {
@@ -7119,6 +7151,7 @@
      }
     ],
     "summary": "Usage by day, key and endpoint",
+    "description": "What the account used on each UTC day, by key and by endpoint: requests, rows, bytes, and how many requests failed.",
     "parameters": [
      {
       "schema": {
@@ -7218,7 +7251,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "getUsage"
    }
   },
   "/v1/public/access-requests": {
@@ -7304,7 +7338,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "requestAccess"
    }
   },
   "/v1/status": {
@@ -7313,6 +7348,7 @@
      "Public"
     ],
     "summary": "Service status and data freshness",
+    "description": "Whether the API, its files and its database answer, how fresh each table is, and whether the recorders are running.",
     "responses": {
      "200": {
       "description": "Status",
@@ -7324,7 +7360,8 @@
        }
       }
      }
-    }
+    },
+    "operationId": "getStatus"
    }
   }
  },
