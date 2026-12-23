@@ -1,6 +1,6 @@
 # Tabularium examples
 
-Code that pulls UFC odds, prediction-market trades and official results from [Tabularium](https://tabularium.markets): a REST API, daily Parquet files and an MCP server, all on one bout ID.
+Code that pulls UFC odds, prediction-market trades and official results from [Tabularium](https://tabularium.markets): a REST API, daily Parquet files and an MCP server, all on one bout ID. Tennis since December 23, 2026: hourly files, one ID per match.
 
 Every example runs on the **free plan**: every official UFC result since 1993, plus one full sample event, UFC 335 (`ufc:event:000002`), with every row on its fights and markets. Make a key at https://tabularium.markets/sign-up (no card), then:
 
@@ -29,6 +29,7 @@ python results_parquet.py   # every UFC bout since 1993 as one Parquet file, int
 | `picks` | Who the writers at two MMA sites picked, bout by bout | 2008 |
 | `camps` | The gym each fighter was listed at around each bout | 2010 |
 | `attention` | Wikipedia page views of fighters and events, day by day | 2015 |
+| `tennis` | Kalshi and Polymarket order books and trades, odds from Pinnacle, FanDuel, BetRivers, Unibet and Bovada, and who won. ATP, WTA, Challenger, ITF and UTR. Hourly files, on Pro and Team | Dec 23, 2026 |
 | `business`, `venues` | Attendance, gate and disclosed pay; the city, altitude and time zone of every event | 1993 |
 
 Each dataset's page lists every table and column: https://tabularium.markets/datasets

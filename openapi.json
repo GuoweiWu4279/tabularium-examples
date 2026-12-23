@@ -3,7 +3,7 @@
  "info": {
   "title": "Tabularium API",
   "version": "1.0.0",
-  "description": "UFC and MMA data for research: the full UFC record since 1993, sportsbook prices as they changed, public betting splits, prediction-market trades and books, live fight stats, card changes and weigh-ins. Also, collected once: fight-card edits on Wikipedia, news headlines, gyms, medical suspensions, full pro records, writers’ picks, Wikipedia page views, altitudes, gates and disclosed pay.\n\nBulk history comes as daily Parquet and JSON Lines files (Flat files). Per-bout and per-market rows, price history (Prices), and the state of a bout or market at any moment (As-of) come as JSON.\n\nTimes are UTC. IDs are ours and stable: ufc:event:…, ufc:bout:…, ufc:fighter:…, mkt:…. Errors are RFC 9457 problem+json. The Free plan reads samples only: the core and coverage datasets in full, and one sample event, ufc:event:000002 (its bouts and markets with every row, and the daily files of 2026-12-12 and 2026-12-13). Pro and Team read the full history. Rate limits: 120 requests a minute per API key on Free, 600 requests a minute per API key on Pro, 1200 requests a minute per API key on Team. The catalog endpoints also answer without a key, up to 60 requests a minute per IP address. Every counted answer says where you stand in RateLimit-Limit, RateLimit-Remaining and RateLimit-Reset (seconds); past the limit the answer is 429 with Retry-After (seconds).\n\nVersions: this is v1, and every address says so. Before a change that breaks it we publish a notice in the documentation, mark what is going away as deprecated here, and where we can keep the old behavior for a period before removing it.",
+  "description": "UFC, MMA and tennis data for research. UFC and MMA: the full UFC record since 1993, sportsbook prices as they changed, public betting splits, prediction-market trades and books, live fight stats, card changes and weigh-ins. Also, collected once: odds on how and when each fight ends since 2012, fight-card edits on Wikipedia, news headlines, gyms, medical suspensions, full pro records, writers’ picks, Wikipedia page views, altitudes, gates and disclosed pay. Tennis, since December 23, 2026: every order-book change and trade on prediction markets, sportsbook odds and results, one ID per match, as files.\n\nBulk history comes as daily Parquet and JSON Lines files (Flat files). Per-bout and per-market rows, price history (Prices), and the state of a bout or market at any moment (As-of) come as JSON.\n\nTimes are UTC. IDs are ours and stable: ufc:event:…, ufc:bout:…, ufc:fighter:…, mkt:…, ten:match:…. Errors are RFC 9457 problem+json. The Free plan reads samples only: the core and coverage datasets in full, and one sample event, ufc:event:000002 (its bouts and markets with every row, and the daily files of 2026-12-12 and 2026-12-13). Pro and Team read the full history. Rate limits: 120 requests a minute per API key on Free, 600 requests a minute per API key on Pro, 1200 requests a minute per API key on Team. The catalog endpoints also answer without a key, up to 60 requests a minute per IP address. Every counted answer says where you stand in RateLimit-Limit, RateLimit-Remaining and RateLimit-Reset (seconds); past the limit the answer is 429 with Retry-After (seconds).\n\nVersions: this is v1, and every address says so. Before a change that breaks it we publish a notice in the documentation, mark what is going away as deprecated here, and where we can keep the old behavior for a period before removing it.",
   "contact": {
    "name": "Tabularium",
    "url": "https://tabularium.markets/contact"
@@ -2468,7 +2468,7 @@
           },
           "src": {
            "type": "string",
-           "description": "The source, as written in the src column of the data.",
+           "description": "The source, as written in the src column of the data. Tennis has one row per recorder: one for each exchange, and ten_odds for its five sportsbooks.",
            "example": "odds_pinnacle"
           },
           "state": {
@@ -2479,7 +2479,7 @@
             "paused",
             "down"
            ],
-           "description": "ok: recording. degraded: recording, with errors. paused: stopped on purpose. down: not recording."
+           "description": "ok: recording. degraded: recording, with errors. paused: stopped on purpose. down: not recording, or, for tennis, no report for 15 minutes."
           },
           "recorders_up": {
            "type": "integer",
@@ -3396,7 +3396,7 @@
      }
     ],
     "summary": "Download links for a table, by day or snapshot",
-    "description": "Parquet and gzipped JSON Lines, one set per UTC day (daily tables) or per full rebuild (snapshot tables). Links are pre-signed and expire after 15 minutes; files never change once written (the name carries the content hash), so a link you fetch again points at the same bytes. Signed in on tabularium.markets, the dashboard fetches these links with your session, so you can download without making a key.\n\nBefore you count rows of pm.book_delta or add up sizes in pm.book_snap: Polymarket keeps one order book per market and publishes it from both outcomes, so every change and every book appears twice, at price p for one outcome and 1 − p for the other, with the same size on the opposite side. Keep the rows where mirror is false to count each once. Trades are not doubled.",
+    "description": "Parquet and gzipped JSON Lines, one set per UTC day (daily tables) or per full rebuild (snapshot tables). Tennis adds a file every hour; its order books are Parquet only. Links are pre-signed and expire after 15 minutes; files never change once written (the name carries the content hash), so a link you fetch again points at the same bytes. Signed in on tabularium.markets, the dashboard fetches these links with your session, so you can download without making a key.\n\nBefore you count rows of pm.book_delta or add up sizes in pm.book_snap: Polymarket keeps one order book per market and publishes it from both outcomes, so every change and every book appears twice, at price p for one outcome and 1 − p for the other, with the same size on the opposite side. Keep the rows where mirror is false to count each once. Trades are not doubled.",
     "parameters": [
      {
       "schema": {
@@ -3472,10 +3472,10 @@
        "minimum": 1,
        "maximum": 92,
        "default": 31,
-       "description": "Days per page (max 92)."
+       "description": "Days per page (max 92). Fewer come back when they have more than 2500 files between them; next_cursor goes on from there."
       },
       "required": false,
-      "description": "Days per page (max 92).",
+      "description": "Days per page (max 92). Fewer come back when they have more than 2500 files between them; next_cursor goes on from there.",
       "name": "limit",
       "in": "query"
      },
