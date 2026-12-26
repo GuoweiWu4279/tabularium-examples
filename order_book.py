@@ -2,7 +2,7 @@
 
     python order_book.py nfl:game:20261225-LAR-SEA 2026-12-26T02:55:00Z
 
-Works the same for nfl, nba, nhl, cfb and soccer, from Dec 26, 2026 on. Game IDs are in each league's `games` table."""
+Works the same for nfl, nba, nhl, cfb, soccer, cricket and esports, from Dec 26, 2026 on. Game IDs are in each league's `games` table."""
 import io
 import os
 import sys
