@@ -15,13 +15,17 @@ python results_parquet.py   # every UFC bout since 1993 as one Parquet file, int
 With a key on Pro or Team, the order book of an NFL, NBA, NHL, college football or soccer game at any second, rebuilt from Kalshi's full books and every change since:
 
 ```bash
-python order_book.py nfl:game:20261225-LAR-SEA 2026-12-26T04:05:00Z
+python order_book.py nfl:game:20261225-LAR-SEA 2026-12-26T02:55:00Z
 ```
 
 ```
-SEA to win, 2026-12-26 04:05:00 UTC (KXNFLGAME-26DEC25LARSEA-SEA)
-    bid size   bid | ask   ask size
-   1,432,522  0.98 | 0.99  145,975
+Seattle wins, 2026-12-26 02:55:00 UTC (KXNFLGAME-26DEC25LARSEA-SEA)
+    bid size    bid | ask    ask size
+      81,759  0.650 | 0.660  1,901,597
+     536,708  0.640 | 0.670  422,594
+     221,030  0.630 | 0.680  258,674
+     212,495  0.620 | 0.690  110,170
+      60,131  0.610 | 0.700  49,242
 ```
 
 ## What's in the data
