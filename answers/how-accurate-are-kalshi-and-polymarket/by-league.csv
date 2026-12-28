@@ -1,0 +1,5 @@
+League,Games,Favorite won,"Favorite won, %","Price said, %",Brier score
+NFL,749,510,68.1,67.1,0.206
+NBA,3054,2094,68.6,69.4,0.201
+NHL,2900,1706,58.8,59.4,0.237
+College football,1874,1419,75.7,75.2,0.164

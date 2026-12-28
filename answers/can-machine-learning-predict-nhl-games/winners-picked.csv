@@ -1,0 +1,8 @@
+Picked by,Winners,"Winners, %"
+The closing moneyline,7858,59.9
+"Boosted trees, given the closing moneyline",7845,59.8
+"Logistic regression, given the closing moneyline",7752,59.1
+Gradient-boosted trees,7694,58.6
+Logistic regression,7684,58.6
+Elo alone,7668,58.4
+"The home team, every time",7082,54.0

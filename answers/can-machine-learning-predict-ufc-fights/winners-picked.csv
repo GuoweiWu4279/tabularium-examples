@@ -1,0 +1,8 @@
+Picked by,Winners,"Winners, %",Brier score
+Closing odds,2884,67.4,0.207
+Opening odds,2797,65.4,0.218
+Logistic regression,2659,62.1,0.228
+Gradient-boosted trees,2671,62.4,0.230
+"Logistic regression, given the closing odds",2859,66.8,0.211
+"Boosted trees, given the closing odds",2843,66.4,0.210
+"The red corner, every time",2434,56.9,—

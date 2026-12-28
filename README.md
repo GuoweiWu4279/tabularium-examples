@@ -1,6 +1,75 @@
-# Tabularium examples
+# Tabularium: sports betting and prediction-market data
 
-Code that pulls sports-betting market data from [Tabularium](https://tabularium.markets): Kalshi and Polymarket order books and trades, sportsbook odds and results for the NFL, NBA, NHL, college football, soccer, cricket, esports, tennis and the UFC. A REST API, Parquet files and an MCP server, with one ID per game, match or bout.
+[Tabularium](https://tabularium.markets) is a market-data service for the NFL, NBA, NHL, college football, soccer, cricket, esports, tennis and the UFC: Kalshi and Polymarket order books and trades, sportsbook odds as they changed, closing lines since 1952, injury reports, line-ups, referees, weather, rest and travel, and results, matched to one ID per game, match or bout. REST API, Parquet and JSON Lines files, and an MCP server.
+
+This repository has code that runs against it, and the numbers we have counted from it so far.
+
+## How far back it goes
+
+<!-- overview: build_answers.py writes this part -->
+
+|  | Order books | Trades | Sportsbook odds | Past odds | Public betting | Results | Who played | Injuries | Line-ups | Officials | Weather | Venue, rest | News times | Model table |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UFC | Dec 2026, recorded live | 2024 | Dec 2026, recorded live | 2007 | Dec 2026 | 1993 |  | 2001 to 2023 | 2006 | 2000 |  | 1993 | 2003 | 1993 |
+| NFL | Dec 2026, recorded live | 2023, still being filled in | Dec 2026, recorded live | 1952 | Dec 2026 | 2024 | 2024 | Dec 2026 | 2024 | 2012 | 2024 | 2024 | 2024 | 1952 |
+| NBA | Dec 2026, recorded live | 2023, still being filled in | Dec 2026, recorded live | 2006 | Dec 2026 | 2024 | 2006 | 2018 | Dec 2026 | 2006 |  | 2024 | Dec 2026 | 2006 |
+| NHL | Dec 2026, recorded live | 2024, still being filled in | Dec 2026, recorded live | 2006 | Dec 2026 | 2024 | 2024 | Dec 2026 | 2024 | 2016 | 2024 | 2024 | 2024 | 2006 |
+| College football | Dec 2026, recorded live | 2024, still being filled in | Dec 2026, recorded live | 2006 | Dec 2026 | 2025 |  | Dec 2026 |  | 2019 | 2025 | 2025 | Dec 2026 | 2006 |
+| Soccer | Dec 2026, recorded live | 2025, still being filled in | Dec 2026, recorded live |  | Dec 2026 | 2024 |  | Dec 2026 | Dec 2026 | Dec 2026 | Dec 2026 | Dec 2026 | Dec 2026 |  |
+| Tennis | Dec 2026, recorded live | 2024, still being filled in | Dec 2026, recorded live | 2021 |  | 2021 |  |  |  |  |  |  |  |  |
+| Cricket | Dec 2026, recorded live | 2025, still being filled in | Dec 2026, recorded live |  |  | 2023 |  |  |  |  |  |  | Dec 2026 |  |
+| Esports | Dec 2026, recorded live | Jan 2026, still being filled in | Dec 2026, recorded live |  |  | 2025 |  |  |  |  |  |  | Dec 2026 |  |
+
+<!-- overview end -->
+
+## Questions it has answered
+
+Each page says how it was counted. The tables behind it are here as CSV, free to quote with a link to the page.
+
+<!-- answers: build_answers.py writes this part -->
+
+**Favorites and underdogs**
+
+- [How Often Do NFL Favorites Win and Cover the Spread?](https://tabularium.markets/how-often-do-nfl-favorites-win) NFL favorites won 66.3% of 11,884 games and covered the spread in 48.6%, by the closing line since 1979. ([tables](answers/how-often-do-nfl-favorites-win))
+- [How Often Do NBA Favorites Win and Cover the Spread?](https://tabularium.markets/how-often-do-nba-favorites-win) NBA favorites won 68.7% of 21,245 games and covered the spread in 50.0%, by the closing line since 2006. ([tables](answers/how-often-do-nba-favorites-win))
+- [How Often Do NHL Favorites Win?](https://tabularium.markets/how-often-do-nhl-favorites-win) NHL favorites won 58.8% of 21,028 games, underdogs 41.2%, by the closing moneyline since 2006. ([tables](answers/how-often-do-nhl-favorites-win))
+- [How Often Do College Football Favorites Win and Cover?](https://tabularium.markets/how-often-do-college-football-favorites-win) College football favorites won 76.4% of 13,823 games and covered the spread in 49.9%, by the closing line since 2006. ([tables](answers/how-often-do-college-football-favorites-win))
+- [How Often Do FCS Teams Beat FBS Teams?](https://tabularium.markets/how-often-do-fcs-teams-beat-fbs-teams) FCS teams have won 150 of 2,160 games against FBS teams since 2006: 6.9%. ([tables](answers/how-often-do-fcs-teams-beat-fbs-teams))
+- [How Often Do UFC Favorites Win?](https://tabularium.markets/how-often-do-ufc-favorites-win) UFC favorites won 66.7% of 6,518 fights from 2013 to 2026, by the average closing line. ([tables](answers/how-often-do-ufc-favorites-win))
+
+**Rest, injuries and home field**
+
+- [How Often Do NBA Teams Win Without Their Starters?](https://tabularium.markets/how-often-do-nba-teams-win-without-their-starters) NBA teams with two more starters out than the other side won 37.2% of 1,356 games since Dec 17, 2018. ([tables](answers/how-often-do-nba-teams-win-without-their-starters))
+- [How Often Do NBA Teams Win on the Second Night of a Back-to-Back?](https://tabularium.markets/nba-back-to-back-win-percentage) NBA teams that had played the night before won 44.8% of 706 games against a team that had not: 48.5% at home, 41.3% on the road. ([tables](answers/nba-back-to-back-win-percentage))
+- [How Often Do NHL Teams Win on the Second Night of a Back-to-Back?](https://tabularium.markets/nhl-back-to-back-win-percentage) NHL teams that had played the night before won 40.0% of 588 games against a team that had not: 48.7% at home, 36.9% on the road. ([tables](answers/nhl-back-to-back-win-percentage))
+- [How Often Do NFL Teams Win After a Bye Week?](https://tabularium.markets/nfl-bye-week-win-percentage) NFL teams coming off a bye won 54.0% of 87 games against a team that was not: 53.2% at home, 55.0% on the road. ([tables](answers/nfl-bye-week-win-percentage))
+- [How Often Do Questionable NBA Players Play?](https://tabularium.markets/how-often-do-questionable-nba-players-play) NBA regulars who were questionable three hours before tip-off played 55.0% of the time: 4,827 of 8,774 since Oct 19, 2021. ([tables](answers/how-often-do-questionable-nba-players-play))
+- [How Often Do Questionable NFL Players Play?](https://tabularium.markets/how-often-do-questionable-nfl-players-play) NFL players who were questionable on the last injury report played 66.2% of the time: 1,538 of 2,325 since Sep 5, 2025. ([tables](answers/how-often-do-questionable-nfl-players-play))
+- [NFL Home-Field Advantage by Year, Since 1952](https://tabularium.markets/nfl-home-field-advantage-by-year) NFL home teams won 53.1% of their games since 2020, down from 59.6% in 1990 to 1999. ([tables](answers/nfl-home-field-advantage-by-year))
+- [NBA Home-Court Advantage by Year, Since 2006–07](https://tabularium.markets/nba-home-court-advantage-by-year) NBA home teams won 54.9% of their games since 2020–21, down from 59.9% in 2006–07 to 2009–10. ([tables](answers/nba-home-court-advantage-by-year))
+- [NHL Home-Ice Advantage by Year, Since 2006–07](https://tabularium.markets/nhl-home-ice-advantage-by-year) NHL home teams have won 54.3% of their games since 2006–07, and it has hardly changed. ([tables](answers/nhl-home-ice-advantage-by-year))
+- [College Football Home-Field Advantage by Year, Since 2006](https://tabularium.markets/college-football-home-field-advantage-by-year) College football home teams have won 58.7% of their games since 2006, and home field is worth about 2.5 points. ([tables](answers/college-football-home-field-advantage-by-year))
+- [How Many Games Do NBA Starters Miss a Season?](https://tabularium.markets/how-many-games-do-nba-starters-miss) NBA players who average 30 minutes missed 22.1% of regular-season games in 2025–26, about 18 of 82. ([tables](answers/how-many-games-do-nba-starters-miss))
+
+**Exchanges and sportsbooks**
+
+- [Kalshi vs Polymarket vs Sportsbooks: Whose Odds Are Best?](https://tabularium.markets/kalshi-vs-polymarket-vs-sportsbook-odds) $102.55 for $100 back, at Pinnacle. What the same bet cost at Kalshi, Polymarket, Pinnacle, FanDuel, BetRivers and Bovada, at the same moment, fees included: 40 NFL, NBA, NHL and college football games so far. ([tables](answers/kalshi-vs-polymarket-vs-sportsbook-odds))
+- [Kalshi Polymarket Arbitrage: How Often Is It Really There?](https://tabularium.markets/kalshi-polymarket-arbitrage) Buying one team on Kalshi and the other on Polymarket cost less than $1 with fees 940 times in 27 games, for 210 seconds in all. ([tables](answers/kalshi-polymarket-arbitrage))
+- [Kalshi Trading Volume by Sport and League](https://tabularium.markets/kalshi-volume-by-sport) 178.6B contracts traded. Basketball is the most traded sport on Kalshi: 39.4 billion of 178.6 billion contracts so far. ([tables](answers/kalshi-volume-by-sport))
+- [Are Prediction Markets More Accurate Than Sportsbooks?](https://tabularium.markets/are-prediction-markets-more-accurate-than-sportsbooks) On UFC fights they come out level. Of the same 671 fights, Kalshi picked 70.0% of the winners, Polymarket 70.0% and the sportsbooks 70.2%. ([tables](answers/are-prediction-markets-more-accurate-than-sportsbooks))
+- [How Accurate Are Kalshi and Polymarket on Sports?](https://tabularium.markets/how-accurate-are-kalshi-and-polymarket) The favorite on Polymarket won 66.8% of 8,577 NFL, NBA, NHL and college football games, and its price had said 67.1%. ([tables](answers/how-accurate-are-kalshi-and-polymarket))
+
+**Picking winners**
+
+- [Can Machine Learning Predict NFL Games?](https://tabularium.markets/can-machine-learning-predict-nfl-games) Two standard models picked 64.6% and 64.9% of the winners in 5,620 NFL games. ([tables](answers/can-machine-learning-predict-nfl-games))
+- [Can Machine Learning Predict NBA Games?](https://tabularium.markets/can-machine-learning-predict-nba-games) Two standard models picked 66.0% and 66.1% of the winners in 12,979 NBA games. ([tables](answers/can-machine-learning-predict-nba-games))
+- [Can Machine Learning Predict NHL Games?](https://tabularium.markets/can-machine-learning-predict-nhl-games) Two standard models both picked 58.6% of the winners in 13,123 NHL games, the favorite by the closing moneyline 59.9%. ([tables](answers/can-machine-learning-predict-nhl-games))
+- [Can Machine Learning Predict College Football Games?](https://tabularium.markets/can-machine-learning-predict-college-football-games) Two standard models picked 71.8% and 71.2% of the winners in 7,682 college football games, the favorite by the closing spread 73.5%. ([tables](answers/can-machine-learning-predict-college-football-games))
+- [Can Machine Learning Predict UFC Fights?](https://tabularium.markets/can-machine-learning-predict-ufc-fights) Two standard models trained on UFC records, stats and rankings picked the winner in 62.1% and 62.4% of 4,279 fights. ([tables](answers/can-machine-learning-predict-ufc-fights))
+
+<!-- answers end -->
+
+## Run the examples
 
 These run on the **free plan**: every official UFC result since 1993, plus one full sample event, UFC 335 (`ufc:event:000002`), with every row on its fights and markets. Make a key at https://tabularium.markets/sign-up (no card), then:
 
@@ -12,10 +81,24 @@ python price_history.py     # how the odds on Pereira vs Pavlovich moved, book b
 python results_parquet.py   # every UFC bout since 1993 as one Parquet file, into DuckDB
 ```
 
-With a key on Pro or Team, the order book of an NFL, NBA, NHL, college football or soccer game, a cricket or an esports match at any second, rebuilt from Kalshi's full books and every change since:
+With a key on Pro or Team:
 
 ```bash
-python order_book.py nfl:game:20261225-LAR-SEA 2026-12-26T02:55:00Z
+python closing_lines.py nfl                  # how often favorites win and cover, by the size of the spread; also nba and cfb
+python injury_report.py nba 2018-12-25       # every change of status on the injury report, with the second it came out
+python model_table.py nfl 2016               # a first model next to the closing line, season by season; also nba, nhl and cfb
+python order_book.py nfl:game:20261225-LAR-SEA 2026-12-26T02:55:00Z     # a game's order books at any second
+```
+
+```
+nfl: 11,988 games since 1979-09-01
+
+             games favorite won covered
+up to 2.5    2,398        53.1%   49.7%
+3 to 6.5     5,943        63.8%   48.5%
+7 to 9.5     2,198        75.7%   48.5%
+10 to 14     1,228        82.3%   47.3%
+more than 14   221        92.8%   47.2%
 ```
 
 ```
@@ -28,31 +111,30 @@ Seattle wins, 2026-12-26 02:55:00 UTC (KXNFLGAME-26DEC25LARSEA-SEA)
       60,131  0.610 | 0.700  49,242
 ```
 
-## What's in the data
+## What the tables are
 
-| Dataset | What | Since |
-| --- | --- | --- |
-| `nfl`, `nba`, `nhl`, `cfb` | NFL, NBA, NHL and college football on Kalshi and Polymarket: every order-book change, trade and best price, matched to odds from Pinnacle, FanDuel, BetRivers, Unibet and Bovada. Winners, spreads, totals, futures, and player props in the NFL and NBA. Games, markets and who won go back to the 2024 season (college football: 2025); trades from before Dec 26, 2026 are being added. Files, on Pro and Team | Dec 26, 2026 |
-| `soccer` | The same books, trades, prices and odds for some thirty leagues and cups, among them the Premier League, La Liga, Serie A, the Bundesliga, Ligue 1 and Liga MX, with the draw, corners, correct scores and results. Files, on Pro and Team | Dec 26, 2026 |
-| `esports` | Counter-Strike 2, League of Legends, Dota 2, Valorant and others: books and trades down to single maps, map handicaps and total maps, odds from Pinnacle, BetRivers and Bovada, and results. Files, on Pro and Team | Dec 26, 2026 |
-| `cricket` | T20, one-day and Test, men and women: books and trades on who wins, the draw in Tests included, odds from Pinnacle, FanDuel, BetRivers and Bovada, and who won. Files, on Pro and Team | Dec 26, 2026 |
-| `tennis` | Every match on Kalshi and Polymarket and who won. Their order books and trades, and odds from Pinnacle, FanDuel, BetRivers, Unibet and Bovada, since Dec 23, 2026; Polymarket's trades since January 2024, Kalshi's older ones are being added. Singles results from 2021 to Dec 22, 2026, about half with Pinnacle's opening price (from [Valuebetennis](https://www.valuebetennis.com/en/donnees.htm), CC BY 4.0). ATP, WTA, Challenger, ITF and UTR. Files, on Pro and Team | Jan 2021 |
-| `core` | Official UFC results, round-by-round stats, judges' scores, rankings | 1993 |
-| `odds` | UFC sportsbook odds: consensus line, book by book from 2021, live changes from Dec 17, 2026 | 2007 |
-| `pm` | Kalshi and Polymarket UFC trades; order-book changes from Dec 17, 2026 | 2024 |
-| `splits` | Public betting splits on the UFC, every change | Dec 17, 2026 |
-| `card`, `livestats`, `weighin` | Card changes, live fight stats, weigh-ins | Dec 17, 2026 |
-| `model` | One row per UFC bout since 1993 with pre-fight features, ready to train on | 1993 |
-| `records` | Full pro records of nearly every UFC fighter, fights outside the UFC included | 1980 |
-| `medical` | Medical suspensions after fights, from lists published up to February 2023 | 2001 |
-| `news` | Links to MMA stories from nine outlets, each with the best time known for it; no article text | 2003 |
-| `card_history` | Every change editors made to a fight card on Wikipedia, to the second | 2006 |
-| `picks` | Who the writers at two MMA sites picked, bout by bout | 2008 |
-| `camps` | The gym each fighter was listed at around each bout | 2010 |
-| `attention` | Wikipedia page views of fighters and events, day by day | 2015 |
-| `business`, `venues` | Attendance, gate and disclosed pay; the city, altitude and time zone of every event | 1993 |
+The leagues share one shape, so code for one works for the next.
 
-Each dataset's page lists every table and column: https://tabularium.markets/datasets
+| Table | What a row is |
+| --- | --- |
+| `games`, `markets` | A game with its start, score and winner; a market with how it settled |
+| `book_snap`, `book_delta` | Full order books on Kalshi and Polymarket, and every change between them |
+| `trade`, `stat` | Every trade; every change of the best price |
+| `odds` | A price at Pinnacle, FanDuel, BetRivers, Unibet or Bovada, each time it changed: winners, spreads, totals, player props, futures |
+| `closing` | Closing spread, total or moneyline and the final score, one row per game and source |
+| `injury` | A change to the injury or availability report, with when it was public |
+| `lineup` | Line-ups, inactives, depth charts and starting goalies as they were announced |
+| `played` | Who really played, for how long, and why not |
+| `official` | Referees, umpires, linespersons |
+| `weather` | Forecasts for the stadium before the game, and what was measured |
+| `stadium`, `rest` | Where a game is played, with altitude, roof and time zone; days since the last game, miles travelled, time zones crossed |
+| `splits` | Share of the bets and of the money on each side at DraftKings, each time it changed |
+| `news` | A headline about the team or its players, with when it was public; links, no article text |
+| `model` | One row per game with everything known before it, ready to train on |
+
+The UFC has its own: results, round-by-round stats and judges' scores since 1993 (`core`), odds since 2007 (`odds`), Kalshi and Polymarket (`pm`), betting splits (`splits`), rankings, gyms, medical suspensions, full pro records, card changes, weigh-ins, and one row per bout to train on (`model`).
+
+Every column of every table: https://tabularium.markets/datasets
 
 ## Use it from Claude, ChatGPT or Cursor
 
