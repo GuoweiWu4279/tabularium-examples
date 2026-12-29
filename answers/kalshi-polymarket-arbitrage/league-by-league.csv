@@ -1,6 +1,6 @@
 League,Games,Openings,Seconds open per hour,Half gone within
-NFL,2,76,4.2,90 ms
-NBA,9,286,1.4,28 ms
-NHL,11,439,4.4,66 ms
+NFL,11,433,7.2,101 ms
+NBA,21,584,1.9,35 ms
+NHL,12,455,4.1,65 ms
 College football,5,139,2.5,82 ms
-All games,27,940,3.1,47 ms
+All games,49,1611,3.8,50 ms

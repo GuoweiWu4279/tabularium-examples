@@ -1,7 +1,7 @@
 """A first model next to the closing line, each season picked by what was learned from the seasons before it. Pro or Team plan.
 
     pip install scikit-learn
-    python model_table.py nfl 2016        also nba, nhl and cfb
+    python model_table.py nfl 2016        also nba, nhl, cfb and cbb
 
 One row per game, with what was known before it. Results (result_*) and betting lines (open_*, close_*) are apart, so they are easy to leave out."""
 import io
@@ -31,6 +31,8 @@ line = t.close_home_win_prob - 0.5 if league == "nhl" else -t.close_home_spread
 t = t.assign(line=line)[(t.result_winner != "tie") & (line.fillna(0) != 0)]
 if league == "cfb":
     t = t[t.away_fbs & t.home_fbs]
+if league == "cbb":
+    t = t[t.away_d1 & t.home_d1]
 won = t.result_winner == "home"
 x = t.select_dtypes("number").astype(float)
 x = x.drop(columns=["line", *(c for c in x if c.startswith(("result_", "open_", "close_")))])

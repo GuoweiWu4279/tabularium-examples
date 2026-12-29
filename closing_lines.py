@@ -1,8 +1,9 @@
-"""How often favorites win and cover, by the size of the spread, from every closing line since 1979 (NFL) or 2006 (NBA, college football). Pro or Team plan.
+"""How often favorites win and cover, by the size of the spread, from every closing line since 1979 (NFL) or 2006 (NBA, college football and basketball). Pro or Team plan.
 
     python closing_lines.py nfl
     python closing_lines.py nba
-    python closing_lines.py cfb"""
+    python closing_lines.py cfb
+    python closing_lines.py cbb"""
 import io
 import os
 import sys

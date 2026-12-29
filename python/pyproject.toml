@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tabularium-markets"
+description = "Python client for Tabularium: Kalshi and Polymarket order books and trades, sportsbook odds, injuries, line-ups and results for the NFL, NBA, NHL, college sports, soccer, tennis, cricket, esports and the UFC."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Tabularium", email = "hello@tabularium.markets" }]
+keywords = ["kalshi", "polymarket", "prediction markets", "historical data", "order book", "sports betting", "odds", "closing line", "injury report", "nfl", "nba", "nhl", "ufc", "soccer", "tennis", "esports"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = ["pandas>=2.0", "pyarrow>=14"]
+dynamic = ["version"]
+
+[project.urls]
+Homepage = "https://tabularium.markets"
+Documentation = "https://tabularium.markets/docs"
+"What is in it" = "https://tabularium.markets/datasets"
+Changelog = "https://tabularium.markets/changelog"
+Examples = "https://github.com/GuoweiWu4279/tabularium-examples"
+
+[tool.setuptools.dynamic]
+version = { attr = "tabularium_markets.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
