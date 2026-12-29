@@ -31,9 +31,13 @@ Each page says how it was counted. The tables behind it are here as CSV, free to
 
 **Team records**
 
-- [NFL ATS Records: Every Team Against the Spread](https://tabularium.markets/nfl-ats-records) 12–3–0 best record against the spread this season. Every NFL team’s record against the spread in 2026 and since 2006, updated daily. ([tables](answers/nfl-ats-records))
-- [NBA ATS Records: Every Team Against the Spread](https://tabularium.markets/nba-ats-records) 22–12–0 best record against the spread this season. Every NBA team’s record against the spread in 2026–27 and since 2006–07, updated daily. ([tables](answers/nba-ats-records))
-- [NHL Puck Line Records: Every Team Against the Spread](https://tabularium.markets/nhl-puck-line-records) 28–12 best record on the puck line this season. Every NHL team’s record on the puck line in 2026–27 and since 2006–07, updated daily. ([tables](answers/nhl-puck-line-records))
+- [NFL ATS Records 2026: Every Team Against the Spread](https://tabularium.markets/nfl-ats-records) 12–3–0 best record against the spread this season. Every NFL team’s record against the spread in 2026 and since 2006, updated daily. ([tables](answers/nfl-ats-records))
+- [NBA ATS Records 2026–27: Every Team Against the Spread](https://tabularium.markets/nba-ats-records) 22–12–0 best record against the spread this season. Every NBA team’s record against the spread in 2026–27 and since 2006–07, updated daily. ([tables](answers/nba-ats-records))
+- [NHL Puck Line Records 2026–27: Every Team Against the Spread](https://tabularium.markets/nhl-puck-line-records) 28–12 best record on the puck line this season. Every NHL team’s record on the puck line in 2026–27 and since 2006–07, updated daily. ([tables](answers/nhl-puck-line-records))
+- [College Football ATS Records 2026: Every Team Against the Spread](https://tabularium.markets/college-football-ats-records) 12–2–0 best record against the spread this season. Every FBS college football team’s record against the spread in 2026 and since 2006, updated daily and listed by conference. ([tables](answers/college-football-ats-records))
+- [Bowl Game ATS Records by Season, Conference and Team](https://tabularium.markets/bowl-game-ats-records) Bowl favorites have won 65.0% of games since the 2006 season and covered the spread in 50.3%. ([tables](answers/bowl-game-ats-records))
+- [College Basketball ATS Records 2026–27: Every Team Against the Spread](https://tabularium.markets/college-basketball-ats-records) 11–2–0 best record against the spread this season. Every Division I basketball team’s record against the spread in 2026–27 and since 2006–07, updated daily and listed by conference. ([tables](answers/college-basketball-ats-records))
+- [March Madness ATS Records by Seed, Matchup and Team](https://tabularium.markets/march-madness-ats-records) 6.8 first-round wins a year by a seed of ten or lower. How each seed has done in the NCAA tournament since 2011, straight up and against the spread: the first round seed against seed, from No. ([tables](answers/march-madness-ats-records))
 
 **Favorites and underdogs**
 
@@ -83,7 +87,7 @@ Each page says how it was counted. The tables behind it are here as CSV, free to
 
 - [Kalshi vs Polymarket vs Sportsbooks: Whose Odds Are Best?](https://tabularium.markets/kalshi-vs-polymarket-vs-sportsbook-odds) $102.62 for $100 back, at Pinnacle. What the same bet cost at Kalshi, Polymarket, Pinnacle, FanDuel, BetRivers and Bovada, at the same moment, fees included: 53 NFL, NBA, NHL and college football games so far. ([tables](answers/kalshi-vs-polymarket-vs-sportsbook-odds))
 - [Kalshi Polymarket Arbitrage: How Often Is It Really There?](https://tabularium.markets/kalshi-polymarket-arbitrage) Buying one team on Kalshi and the other on Polymarket cost less than $1 with fees 1,611 times in 49 games, for 464 seconds in all. ([tables](answers/kalshi-polymarket-arbitrage))
-- [Kalshi Trading Volume by Sport and League](https://tabularium.markets/kalshi-volume-by-sport) 178.8B contracts traded. Basketball is the most traded sport on Kalshi: 39.4 billion of 178.8 billion contracts so far. ([tables](answers/kalshi-volume-by-sport))
+- [Kalshi Trading Volume by Sport and League](https://tabularium.markets/kalshi-volume-by-sport) 179.1B contracts traded. Basketball is the most traded sport on Kalshi: 39.5 billion of 179.1 billion contracts so far. ([tables](answers/kalshi-volume-by-sport))
 - [Are Prediction Markets More Accurate Than Sportsbooks?](https://tabularium.markets/are-prediction-markets-more-accurate-than-sportsbooks) On UFC fights they come out level. Of the same 671 fights, Kalshi picked 70.0% of the winners, Polymarket 70.0% and the sportsbooks 70.2%. ([tables](answers/are-prediction-markets-more-accurate-than-sportsbooks))
 - [How Accurate Are Kalshi and Polymarket on Sports?](https://tabularium.markets/how-accurate-are-kalshi-and-polymarket) The favorite on Polymarket won 66.8% of 8,577 NFL, NBA, NHL and college football games, and its price had said 67.1%. ([tables](answers/how-accurate-are-kalshi-and-polymarket))
 
