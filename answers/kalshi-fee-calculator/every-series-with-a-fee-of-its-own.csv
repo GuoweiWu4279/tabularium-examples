@@ -1,0 +1,179 @@
+Series,Kalshi’s name for it,Fee
+`KXNBAGAME`,NBA Game,Maker pays a quarter
+`KXNFLGAME`,NFL Game,Maker pays a quarter
+`KXMLBGAME`,Professional Baseball Game,Maker pays a quarter
+`KXNCAAFGAME`,College Football Game,Maker pays a quarter
+`KXATPMATCH`,ATP Singles Match,Maker pays a quarter
+`KXNCAAMBGAME`,Men’s College Basketball Game,Maker pays a quarter
+`KXWTAMATCH`,WTA Singles Match,Maker pays a quarter
+`KXWCGAME`,World Cup Game,Maker pays a quarter
+`KXPGATOUR`,PGA Tour,Maker pays a quarter
+`KXNFLSPREAD`,Pro Football Spread,Maker pays a quarter
+`KXNBASPREAD`,NBA Spread,Maker pays a quarter
+`KXNCAAFSPREAD`,College Football Spread,Maker pays a quarter
+`KXNHLGAME`,NHL Game,Maker pays a quarter
+`KXNBATOTAL`,NBA Total,Maker pays a quarter
+`KXMENWORLDCUP`,Men’s World Cup winner,Maker pays a quarter
+`KXNCAAMBSPREAD`,Men’s College Basketball Spread,Maker pays a quarter
+`KXNFLTOTAL`,Pro Football Total Points,Maker pays a quarter
+`KXEPLGAME`,English Premier League Game,Maker pays a quarter
+`KXNCAAMBTOTAL`,Men’s College Basketball Total Points,Maker pays a quarter
+`KXWNBAGAME`,Women’s Pro Basketball Game,Maker pays a quarter
+`KXNCAAFTOTAL`,College Football Total Points,Maker pays a quarter
+`KXLALIGAGAME`,La Liga Game,Maker pays a quarter
+`KXUCLGAME`,UEFA Champions League Game,Maker pays a quarter
+`KXMARMAD`,Men’s College Basketball Tournament Champion,Maker pays a quarter
+`KXSB`,Super Bowl,Maker pays a quarter
+`KXFEDDECISION`,Fed meeting,Maker pays a quarter
+`KXNBA`,Pro Basketball Champion,Maker pays a quarter
+`KXSERIEAGAME`,Serie A Game,Maker pays a quarter
+`KXNFLFIRSTTD`,Pro Football First Touchdown,Maker pays a quarter
+`KXNBASERIES`,NBA Series Winner,Maker pays a quarter
+`KXBUNDESLIGAGAME`,Bundesliga Game,Maker pays a quarter
+`KXNCAAF`,NCAAF Championship,Maker pays a quarter
+`KXLIGUE1GAME`,Ligue 1 Game,Maker pays a quarter
+`KXMLB`,World Series,Maker pays a quarter
+`KXNASCARRACE`,NASCAR Race,Maker pays a quarter
+`KXNBAWEST`,Pro Basketball Western Conference Champion,Maker pays a quarter
+`KXNFLNFCCHAMP`,National Football Conference Champion,Maker pays a quarter
+`KXNFLANYTD`,Pro Football Anytime Touchdown,Maker pays a quarter
+`KXNFLAFCCHAMP`,American Football Conference Champion,Maker pays a quarter
+`KXNFLMVP`,AP Pro Football Regular Season MVP,Maker pays a quarter
+`KXHEISMAN`,Heisman Trophy Winner,Maker pays a quarter
+`KXNHL`,Stanley Cup,Maker pays a quarter
+`KXLLM1`,Year-end top LLM,Maker pays a quarter
+`KXFOMEN`,French Open Men’s,Maker pays a quarter
+`KXF1RACE`,F1 Race,Maker pays a quarter
+`KXBTCY`,BTC price range EOY,No fee
+`KXUSOPEN`,US Open,Maker pays a quarter
+`KXNBAEAST`,Pro Basketball Eastern Conference Champion,Maker pays a quarter
+`KXMLBSERIES`,Pro Baseball Series Winner,Maker pays a quarter
+`KXAAAGASM`,US gas price,Maker pays a quarter
+`KXFED`,Fed funds rate,Maker pays a quarter
+`KXINXY`,S&P 500 yearly range,Maker pays a quarter
+`KXMLBHRDERBY`,Pro Baseball Homerun Derby,Maker pays a quarter
+`KXUCL`,UEFA Champions League,Maker pays a quarter
+`KXBALLONDOR`,Ballon d’Or,Maker pays a quarter
+`KXNBAMVP`,NBA MVP,Maker pays a quarter
+`KXWMENSINGLES`,WIMBLEDON men’s singles,Maker pays a quarter
+`KXTHEOPEN`,The Open Championship,Maker pays a quarter
+`KXCPIYOY`,Inflation,Maker pays a quarter
+`KXRATECUTCOUNT`,Number of rate cuts,Maker pays a quarter
+`KXNASDAQ100Y`,Nasdaq yearly range,Maker pays a quarter
+`KXNHLSERIES`,NHL Series Winner,Maker pays a quarter
+`KXBTCMAX150`,When will bitcoin hit 150k?,Maker pays a quarter
+`KXUSOMENSINGLES`,US Open men’s singles,Maker pays a quarter
+`KXPGA`,PGA Championship,Maker pays a quarter
+`KXMLBAL`,MLB American League Championship,Maker pays a quarter
+`KXLAYOFFSYINFO`,Tech layoffs,No fee
+`KXFOMENSINGLES`,French Open men’s singles,Maker pays a quarter
+`KXNFL2TD`,Pro Football Multiple Touchdowns,Maker pays a quarter
+`KXCPI`,CPI,Maker pays a quarter
+`KXCITRINI`,Will the Citrini scenario materialize?,No fee
+`KXNCAAFPLAYOFF`,College Football Playoff Qualifiers,Maker pays a quarter
+`KXNFLCOTY`,AP Pro Football Coach Of The Year,Maker pays a quarter
+`KXFOWOMEN`,French Open Women’s,Maker pays a quarter
+`KXNFLOROTY`,AP Pro Football Offensive Rookie of the Year,Maker pays a quarter
+`KXPAYROLLS`,Jobs numbers,Maker pays a quarter
+`KXUSOWOMENSINGLES`,US Open women’s singles,Maker pays a quarter
+`KXWWOMENSINGLES`,Wimbledon women’s singles,Maker pays a quarter
+`KXMLBNL`,MLB National League Championship,Maker pays a quarter
+`KXNFLNFCNORTH`,National Football Conference North Winner,Maker pays a quarter
+`KXNBAROY`,NBA Rookie of the Year,Maker pays a quarter
+`KXF1RACEPODIUM`,F1 Race Podium Finisher,Maker pays a quarter
+`KXNATHANSHD`,Nathan’s Hot Dog Eating Contest Winner,Maker pays a quarter
+`KXGDP`,US GDP growth,Maker pays a quarter
+`KXFOWOMENSINGLES`,French Open women’s singles,Maker pays a quarter
+`KXPGARYDER`,Ryder Cup,Maker pays a quarter
+`KXBTCMAX125`,When will bitcoin hit 125k?,Maker pays a quarter
+`KXNBAFINALSMVP`,Finals MVP,Maker pays a quarter
+`KXNFLNFCEAST`,National Football Conference East Winner,Maker pays a quarter
+`KXETHY`,ETH price EOY,No fee
+`KXNFLOPOTY`,AP Pro Football Offensive Player Of The Year,Maker pays a quarter
+`KXNBACOY`,NBA Coach of the Year,Maker pays a quarter
+`KXU3`,Unemployment,Maker pays a quarter
+`KXMLBASGAME`,Professional Baseball All-Star Game,Maker pays a quarter
+`KXWNBA`,WNBA Champion,Maker pays a quarter
+`KXNFLAFCNORTH`,American Football Conference North Winner,Maker pays a quarter
+`KXNFLDPOTY`,AP Pro Football Defensive Player Of The Year,Maker pays a quarter
+`KXTRUMPOUT`,Trump Out As President,No fee
+`KXNEXTIRANLEADER`,Who will be Khamenei’s successor?,No fee
+`KXIPO`,IPOs,Maker pays a quarter
+`KXGREENLAND`,Greenland purchase,No fee
+`KXNHLWEST`,Western Conference Champion,Maker pays a quarter
+`KXNHLEAST`,Eastern Conference Championship,Maker pays a quarter
+`KXNFLNFCWEST`,National Football Conference West Winner,Maker pays a quarter
+`KXINDY500`,Indy 500 Winner,Maker pays a quarter
+`KXNCAAFB12`,Big 12 Champion,Maker pays a quarter
+`KXUEFACL`,UEFA Champions League,Maker pays a quarter
+`KXNATHANDOGS`,Nathan’s hot dogs,Maker pays a quarter
+`KXSUPERBOWLHEADLINE`,Who will headline super bowl,Maker pays a quarter
+`KXNFLCPOTY`,AP Pro Football Comeback Player of the Year,Maker pays a quarter
+`KXNFLAFCWEST`,American Football Conference West Winner,Maker pays a quarter
+`KXNFLNFCSOUTH`,National Football Conference South Winner,Maker pays a quarter
+`KXNFLDROTY`,AP Pro Football Defensive Rookie of the Year,Maker pays a quarter
+`KXNCAAFACC`,ACC Champion,Maker pays a quarter
+`KXNCAAFSEC`,SEC Champion,Maker pays a quarter
+`KXNCAAFB10`,Big Ten Champion,Maker pays a quarter
+`KXNFLAFCSOUTH`,American Football Conference South Winner,Maker pays a quarter
+`KXDOED`,DOE eliminated,No fee
+`KXMLBEXTRAS`,MLB Extra Innings,Taker pays half
+`KXGDPYEAR`,Annual GDP,No fee
+`KXEMMYDSERIES`,Emmys Award for Drama Series,Maker pays a quarter
+`KXGAMBLINGREPEAL`,Gambling Repeal,No fee
+`KXLALIGA`,LA LIGA,Maker pays a quarter
+`KXNFLAFCEAST`,American Football Conference East Winner,Maker pays a quarter
+`KXPAHLAVIHEAD`,Will Pahlavi lead Iran?,No fee
+`KXEPLTOP4`,EPL top 4 teams,Maker pays a quarter
+`KXEGGS`,Egg prices,Maker pays a quarter
+`KXCLUBWC`,Club World Cup Championship,Maker pays a quarter
+`KXCONNSMYTHE`,Conn Smythe trophy,Maker pays a quarter
+`KXSERIEA`,Serie A,Maker pays a quarter
+`KXRTX5090WS`,RTX 5090 Weekly,Maker pays a quarter
+`KXEMMYCSERIES`,Emmys Award for Comedy Series,Maker pays a quarter
+`KXEXPAND`,"Greenland, Panama, Canada control",No fee
+`KXNASCAR`,NASCAR Cup Series playoffs,Maker pays a quarter
+`KXEMMYDACTO`,Emmys Award for Lead Drama Actor,Maker pays a quarter
+`KXH200WS`,Weekly H200,Maker pays a quarter
+`KXH200MS`,H200 Monthly,Maker pays a quarter
+`KXB200WS`,B200 Weekly,Maker pays a quarter
+`KXA100WS`,A100 Weekly,Maker pays a quarter
+`KXH200Q`,H200 Quarterly Directional Price,Maker pays a quarter
+`KXRTX5090MS`,RTX 5090 Monthly,Maker pays a quarter
+`KXEMMYCACTO`,Emmys Award for Lead Comedy Actor,Maker pays a quarter
+`KXH100WS`,H100 Weekly,Maker pays a quarter
+`KXEMMYDACTR`,Emmys Award for Lead Drama Actress,Maker pays a quarter
+`KXBUNDESLIGA`,BUNDESLIGA,Maker pays a quarter
+`KXEMMYCACTR`,Emmys Award for Lead Comedy Actress,Maker pays a quarter
+`KXB200MS`,B200 Monthly,Maker pays a quarter
+`KXH100MON`,H100 Monthly Price,Maker pays a quarter
+`KXLIGUE1`,LIGUE 1,Maker pays a quarter
+`KXH100MS`,H100 Monthly,Maker pays a quarter
+`KXIRANDEMOCRACY`,Will Iran become a democracy in 2026?,No fee
+`KXB200Q`,B200 Quarterly Directional Price,Maker pays a quarter
+`KXB200MON`,B200 Monthly Price,Maker pays a quarter
+`KXRTX5090MON`,RTX 5059 Monthly Price,Maker pays a quarter
+`KXA100MS`,A100 Monthly,Maker pays a quarter
+`KXELECTIRAN`,Will Iran hold a presidential election?,No fee
+`KXPGASOLHEIM`,Solheim Cup,Maker pays a quarter
+`KXH200MON`,H200 Monthly Price,Maker pays a quarter
+`KXH200MAX`,H200 Yearly Directional Price,Maker pays a quarter
+`KXB200MAX`,B100 Yearly Directional Price,Maker pays a quarter
+`KXRTX5090Q`,RTX5090 Quarterly Directional Price,Maker pays a quarter
+`KXA100MON`,A100 Monthly Price,Maker pays a quarter
+`KXTOURDEFRANCE`,Tour de France winner,Maker pays a quarter
+`KXH100W`,H100 Weekly Price,Maker pays a quarter
+`KXA100W`,A100 Weekly Price,Maker pays a quarter
+`KXRTX5090W`,RTX 5090 Weekly Price,Maker pays a quarter
+`KXH200W`,H200 Weekly Price,Maker pays a quarter
+`KXB200W`,B200 Weekly Price,Maker pays a quarter
+`KXH100Q`,H100 Quarterly Directional Price,Maker pays a quarter
+`KXA100MAX`,A100 Yearly Directional Price,Maker pays a quarter
+`KXRTX5090MAX`,RTX5090 Yearly Directional Price,Maker pays a quarter
+`KXA100Q`,A100 Quarterly Directional Price,Maker pays a quarter
+`KXH100MAX`,H100 Yearly Directional Price,Maker pays a quarter
+`KXAOMENSINGLES`,Argentina Open men’s singles,Maker pays a quarter
+`KXMVECROSSCATEGORY`,MVE Cross Category,Maker pays half
+`KXMVECROSSCATEGORY-SHARD1`,MVE Cross Category,Maker pays half
+`KXMVESPORTSMULTIGAMEEXTENDED`,MVE Sport Mutli Game,Maker pays half
+`KXNASCARRACEOLD`,NASCAR Race winner,Maker pays a quarter

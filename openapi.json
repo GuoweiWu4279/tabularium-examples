@@ -3,7 +3,7 @@
  "info": {
   "title": "Tabularium API",
   "version": "1.0.0",
-  "description": "UFC, MMA, tennis, NFL, NBA, NHL, college football, men's college basketball, soccer, cricket and esports data for research. UFC and MMA: the full UFC record since 1993, sportsbook prices as they changed, public betting splits, prediction-market trades and books, live fight stats, card changes and weigh-ins. Also, collected once: odds on how and when each fight ends since 2012, fight-card edits on Wikipedia, news headlines, gyms, medical suspensions, full pro records, writers’ picks, Wikipedia page views, altitudes, gates and disclosed pay. Tennis, since December 23, 2026: every order-book change and trade on prediction markets, sportsbook odds and results; from before, matches, results and trades since January 2024, and singles results since 2021, about half with Pinnacle’s opening price; where each match was played, rest and travel, weather and headlines; one ID per match, as files. NFL, NBA, NHL, college football, men's college basketball, soccer, cricket and esports, since December 26, 2026: every order-book change and trade on prediction markets, best prices, sportsbook odds, player props and futures, results and final scores; for NFL, NBA, NHL, college football, men's college basketball, soccer, cricket and esports also injury reports, line-ups, officials and weather, each change with the moment it was public; one ID per game, as files.\n\nAny table can be asked in SQL (SQL): one SELECT, nothing to download. Bulk history comes as daily Parquet and JSON Lines files (Flat files). Per-bout and per-market rows, price history (Prices), and the state of a bout or market at any moment (As-of) come as JSON.\n\nTimes are UTC. IDs are ours and stable: ufc:event:…, ufc:bout:…, ufc:fighter:…, mkt:…, ten:match:…, nfl:game:…, nba:game:…, nhl:game:…, cfb:game:…, cbb:game:…, soccer:game:…, cricket:game:…, esports:game:…. Errors are RFC 9457 problem+json. The Free plan reads samples only: the core and coverage datasets in full, and one sample event, ufc:event:000002 (its bouts and markets with every row, and the daily files of 2026-12-12 and 2026-12-13). Pro and Team read the full history. Rate limits: 120 requests a minute per API key on Free, 600 requests a minute per API key on Pro, 1200 requests a minute per API key on Team. The catalog endpoints also answer without a key, up to 60 requests a minute per IP address. Every counted answer says where you stand in RateLimit-Limit, RateLimit-Remaining and RateLimit-Reset (seconds); past the limit the answer is 429 with Retry-After (seconds).\n\nVersions: this is v1, and every address says so. Before a change that breaks it we publish a notice in the documentation, mark what is going away as deprecated here, and where we can keep the old behavior for a period before removing it.",
+  "description": "UFC, MMA, tennis, NFL, NBA, NHL, college football, men's college basketball, soccer, cricket, esports and golf data for research. UFC and MMA: the full UFC record since 1993, sportsbook prices as they changed, public betting splits, prediction-market trades and books, live fight stats, card changes and weigh-ins. Also, updated from every day to every week or two: fight-card edits on Wikipedia, news headlines, gyms, full pro records, writers’ picks, Wikipedia page views, altitudes, gates and disclosed pay. Odds on how and when each fight ends go back to 2012. One history has ended: medical suspensions, 2001 to February 2023. Tennis, since December 23, 2026: every order-book change and trade on prediction markets, sportsbook odds and results; from before, matches, results and trades since January 2024, and singles results since 2021, about half with Pinnacle’s opening price; where each match was played, rest and travel, weather and headlines; one ID per match, as files. NFL, NBA, NHL, college football, men's college basketball, soccer, cricket, esports and golf, since December 26, 2026: every order-book change and trade on prediction markets, best prices, sportsbook odds, player props and futures, results and final scores; for NFL, NBA, NHL, college football, men's college basketball, soccer, cricket, esports and golf also injury reports, line-ups, officials and weather, each change with the moment it was public; one ID per game, as files.\n\nAny table can be asked in SQL (SQL): one SELECT, nothing to download. Bulk history comes as daily Parquet and JSON Lines files (Flat files). Per-bout and per-market rows, price history (Prices), and the state of a bout or market at any moment (As-of) come as JSON.\n\nTimes are UTC. IDs are ours and stable: ufc:event:…, ufc:bout:…, ufc:fighter:…, mkt:…, ten:match:…, nfl:game:…, nba:game:…, nhl:game:…, cfb:game:…, cbb:game:…, soccer:game:…, cricket:game:…, esports:game:…, golf:game:…. Errors are RFC 9457 problem+json. The Free plan reads samples only: the core and coverage datasets in full, one sample event, ufc:event:000002 (its bouts and markets with every row, and the daily files of 2026-12-12 and 2026-12-13), and one NFL Sunday (trade, book_snap, book_delta, stat, odds, gap, injury, lineup, weather, parlay_request and parlay_top of 2026-12-27 and 2026-12-28, and in SQL also games, markets, closing, official, rest and stadium, of its 9 games). Pro and Team read the full history. Rate limits: 120 requests a minute per API key on Free, 600 requests a minute per API key on Pro, 1200 requests a minute per API key on Team. The catalog endpoints also answer without a key, up to 60 requests a minute per IP address. Every counted answer says where you stand in RateLimit-Limit, RateLimit-Remaining and RateLimit-Reset (seconds); past the limit the answer is 429 with Retry-After (seconds).\n\nVersions: this is v1, and every address says so. Before a change that breaks it we publish a notice in the documentation, mark what is going away as deprecated here, and where we can keep the old behavior for a period before removing it.",
   "contact": {
    "name": "Tabularium",
    "url": "https://tabularium.markets/contact"
@@ -131,7 +131,47 @@
    "days": [
     "2026-12-12",
     "2026-12-13"
-   ]
+   ],
+   "leagues": {
+    "nfl": {
+     "days": [
+      "2026-12-27",
+      "2026-12-28"
+     ],
+     "daily_tables": [
+      "trade",
+      "book_snap",
+      "book_delta",
+      "stat",
+      "odds",
+      "gap",
+      "injury",
+      "lineup",
+      "weather",
+      "parlay_request",
+      "parlay_top"
+     ],
+     "games": [
+      "nfl:game:20261227-ARI-NO",
+      "nfl:game:20261227-CAR-PIT",
+      "nfl:game:20261227-CLE-BAL",
+      "nfl:game:20261227-JAX-DAL",
+      "nfl:game:20261227-LAC-MIA",
+      "nfl:game:20261227-NE-NYJ",
+      "nfl:game:20261227-SF-KC",
+      "nfl:game:20261227-TB-ATL",
+      "nfl:game:20261227-TEN-LV"
+     ],
+     "game_tables": [
+      "games",
+      "markets",
+      "closing",
+      "official",
+      "rest",
+      "stadium"
+     ]
+    }
+   }
   },
   "without_a_key": {
    "datasets": [
@@ -142,7 +182,7 @@
   },
   "history": {
    "full": "everything we have",
-   "sample": "only what is open to every plan: the datasets, the event and its days in the daily files named here"
+   "sample": "only what is open to every plan: the datasets, the event and its days in the daily files named here, and of a league the days of its daily_tables, as files and in SQL, and in SQL the rows of its games in its game_tables"
   }
  },
  "components": {
@@ -2080,10 +2120,17 @@
      },
      "rows": {
       "type": "integer",
-      "description": "Rows in these files, before the query."
+      "description": "Rows in these files, before the query; with games, those of these games."
      },
      "bytes": {
       "type": "integer"
+     },
+     "games": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "The query saw the rows of these games and no other: of this table your plan reads a sample. Left out when it saw them all."
      }
     },
     "required": [
@@ -2162,7 +2209,7 @@
          "sample"
         ],
         "example": "sample",
-        "description": "What the plan reads: full = everything we have; sample = only what every plan reads, the core and coverage datasets and the sample event ufc:event:000002 with its days in the daily files (openapi.json x-plans)."
+        "description": "What the plan reads: full = everything we have; sample = only what every plan reads, the core and coverage datasets, the sample event ufc:event:000002 with its days in the daily files, and one NFL Sunday (openapi.json x-plans)."
        },
        "max_active_keys": {
         "type": "integer"
@@ -2650,7 +2697,7 @@
           },
           "src": {
            "type": "string",
-           "description": "The source, as written in the src column of the data. Tennis, NFL, NBA, NHL, college football, men's college basketball, soccer, cricket and esports have one row per recorder: one for each exchange, and one for the sportsbooks (ten_odds, nfl_odds, nba_odds, nhl_odds, cfb_odds, cbb_odds, soccer_odds, cricket_odds, esports_odds).",
+           "description": "The source, as written in the src column of the data. Tennis, NFL, NBA, NHL, college football, men's college basketball, soccer, cricket, esports and golf have one row per recorder: one for each exchange, and one for the sportsbooks (ten_odds, nfl_odds, nba_odds, nhl_odds, cfb_odds, cbb_odds, soccer_odds, cricket_odds, esports_odds, golf_odds).",
            "example": "odds_pinnacle"
           },
           "state": {
@@ -2661,7 +2708,7 @@
             "paused",
             "down"
            ],
-           "description": "ok: recording. degraded: recording, with errors. paused: stopped on purpose. down: not recording, or, for tennis, NFL, NBA, NHL, college football, men's college basketball, soccer, cricket and esports, no report for 15 minutes."
+           "description": "ok: recording. degraded: recording, with errors. paused: stopped on purpose. down: not recording, or, for tennis, NFL, NBA, NHL, college football, men's college basketball, soccer, cricket, esports and golf, no report for 15 minutes."
           },
           "recorders_up": {
            "type": "integer",
@@ -3578,7 +3625,7 @@
      }
     ],
     "summary": "Download links for a table, by day or snapshot",
-    "description": "Parquet and gzipped JSON Lines, one set per UTC day (daily tables) or per full rebuild (snapshot tables). Tennis, NFL, NBA, NHL, college football, men's college basketball, soccer, cricket and esports add files every hour; their order books are Parquet only. Links are pre-signed and expire after 15 minutes; files never change once written (the name carries the content hash), so a link you fetch again points at the same bytes. Signed in on tabularium.markets, the dashboard fetches these links with your session, so you can download without making a key.\n\nBefore you count rows of pm.book_delta or add up sizes in pm.book_snap: Polymarket keeps one order book per market and publishes it from both outcomes, so every change and every book appears twice, at price p for one outcome and 1 − p for the other, with the same size on the opposite side. Keep the rows where mirror is false to count each once. Trades are not doubled.",
+    "description": "Parquet and gzipped JSON Lines, one set per UTC day (daily tables) or per full rebuild (snapshot tables). Tennis, NFL, NBA, NHL, college football, men's college basketball, soccer, cricket, esports and golf add files every hour; their order books are Parquet only. Links are pre-signed and expire after 15 minutes; files never change once written (the name carries the content hash), so a link you fetch again points at the same bytes. Signed in on tabularium.markets, the dashboard fetches these links with your session, so you can download without making a key.\n\nBefore you count rows of pm.book_delta or add up sizes in pm.book_snap: Polymarket keeps one order book per market and publishes it from both outcomes, so every change and every book appears twice, at price p for one outcome and 1 − p for the other, with the same size on the opposite side. Keep the rows where mirror is false to count each once. Trades are not doubled.",
     "parameters": [
      {
       "schema": {
@@ -6754,7 +6801,7 @@
      {}
     ],
     "summary": "Ask the tables in SQL",
-    "description": "One SELECT, in DuckDB's SQL, over the same files you can download: join, filter, count and average without fetching anything. Write tables as dataset.table, for example nfl.closing or core.bouts; describe a table with GET /v1/datasets/{dataset}/tables/{table} or with DESCRIBE. A table kept by day has one more column, date, the UTC day of its file. Small ones are read whole; for one with more than 60 MB (trades, odds, order books) say which days with from and to. One query reads up to 300 MB (of big files only the columns it names, so name columns instead of *), runs up to 25 seconds and answers with up to 10,000 rows or 3 MB; truncated says when there was more. Up to 30 queries a minute per key; all queries of an account together may run 2 minutes an hour on Free, 20 minutes an hour on Pro, 60 minutes an hour on Team. read says which files the answer comes from: look there before you take a count for the whole history. The Free plan asks the core and coverage datasets. They answer without a key too, for a first try: up to 20 queries a minute per IP address, 5 seconds and 1,000 rows each.",
+    "description": "One SELECT, in DuckDB's SQL, over the same files you can download: join, filter, count and average without fetching anything. Write tables as dataset.table, for example nfl.closing or core.bouts; describe a table with GET /v1/datasets/{dataset}/tables/{table} or with DESCRIBE. A table kept by day has one more column, date, the UTC day of its file. Small ones are read whole; for one with more than 60 MB (trades, odds, order books) say which days with from and to. One query reads up to 300 MB (of big files only the columns it names, so name columns instead of *), runs up to 25 seconds and answers with up to 10,000 rows or 3 MB; truncated says when there was more. Up to 30 queries a minute per key; all queries of an account together may run 2 minutes an hour on Free, 20 minutes an hour on Pro, 60 minutes an hour on Team. read says which files the answer comes from: look there before you take a count for the whole history. The Free plan asks the core and coverage datasets. They answer without a key too, for a first try: up to 20 queries a minute per IP address, 5 seconds and 1,000 rows each. With its key the Free plan also asks tables kept by day, on its sample days, named in from and to: 2026-12-12 and 2026-12-13 of UFC and MMA, and of the NFL 2026-12-27 and 2026-12-28 of trade, book_snap, book_delta, stat, odds, gap, injury, lineup, weather, parlay_request and parlay_top. Of the NFL's games, markets, closing, official, rest and stadium, which are not kept by day, it sees the rows of that Sunday's 9 games and no other; read then names them in games.",
     "requestBody": {
      "required": true,
      "content": {

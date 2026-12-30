@@ -1,0 +1,6 @@
+Since,Who paid,Formula,Fee
+"Jul 10, 2026",Every sport,0.05 × shares × price × (1 − price),$1.25
+"Mar 31, 2026",Every sport,0.03 × shares × price × (1 − price),$0.75
+"Mar 30, 2026",Every sport,0.03 × dollars paid × price × (1 − price),$0.38
+"Feb 18, 2026","Men’s college basketball, Serie A",0.0175 × dollars paid × price × (1 − price),$0.22
+Before that,Nobody,No fee,$0

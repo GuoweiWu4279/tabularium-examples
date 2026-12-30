@@ -1,0 +1,15 @@
+Kind of market,Rate,Fee
+Sports,0.05,$1.25
+Elections,0.05,$1.25
+Finance,0.05,$1.25
+Tech,0.05,$1.25
+"Bitcoin up or down, 5 and 15 minutes",0.05,$1.25
+Combos (parlays),0.05,$1.25
+Anything not on this list,0.05,$1.25
+Other crypto,0.01,$0.25
+Other politics,0.01,$0.25
+Economics,0.01,$0.25
+Culture,0.01,$0.25
+Weather,0.01,$0.25
+What somebody will say,0.01,$0.25
+Geopolitics,0,$0

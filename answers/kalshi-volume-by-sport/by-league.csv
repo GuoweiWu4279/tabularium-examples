@@ -1,11 +1,11 @@
 League,Sport,Contracts,"Share, %"
-NBA,Basketball,23.7B,13.3
-NFL,Football,21.4B,12.0
-MLB,Baseball,17.7B,9.9
-College football,Football,14.2B,7.9
+NBA,Basketball,23.9B,13.3
+NFL,Football,21.5B,11.9
+MLB,Baseball,17.7B,9.8
+College football,Football,14.3B,8.0
 World Cup,Soccer,13.6B,7.6
-Men’s college basketball,Basketball,11.7B,6.5
-ITF tennis,Tennis,11.2B,6.2
+Men’s college basketball,Basketball,11.8B,6.6
+ITF tennis,Tennis,11.2B,6.3
 ATP Challenger,Tennis,9.7B,5.4
 ATP Tour,Tennis,9.3B,5.2
 WTA Tour,Tennis,6.2B,3.4
@@ -17,10 +17,10 @@ WTA Challenger,Tennis,1.8B,1.0
 Premier League,Soccer,1.7B,0.9
 La Liga,Soccer,1.6B,0.9
 Champions League,Soccer,1.5B,0.9
-Women’s college basketball,Basketball,1.3B,0.7
+Women’s college basketball,Basketball,1.4B,0.8
 Counter-Strike 2,Esports,1.2B,0.6
 Indian Premier League,Cricket,1.1B,0.6
-Liga MX,Soccer,987M,0.6
+Liga MX,Soccer,987M,0.5
 MLS,Soccer,814M,0.5
 League of Legends,Esports,730M,0.4
 Serie A,Soccer,690M,0.4

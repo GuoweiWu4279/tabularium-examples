@@ -1,0 +1,17 @@
+Market,Pays a quarter,Pays nothing
+NFL,"Winner, spread and total of a game, the first touchdown, divisions, conferences, the Super Bowl, the season’s awards","Anytime touchdowns and other player props, team totals, halves and quarters"
+College football,"Winner, spread and total of a game, the biggest conference titles, the playoff, the Heisman","Team totals, halves and quarters"
+NBA,"Winner, spread and total of a game, playoff series, conferences, the title, MVP, rookie and coach of the year","Player props, team totals, halves and quarters"
+College basketball,"Men: winner, spread and total of a game, March Madness",Women’s games; team totals and first halves
+MLB,"Winner of a game or a series, the pennants, the World Series, the All-Star Game","Run lines, totals, first innings, player props"
+NHL,"Winner of a game or a series, the conferences, the Stanley Cup","Puck lines, totals, goal scorers, periods"
+Soccer,"Winner of a match in the Premier League, La Liga, Serie A, the Bundesliga, Ligue 1 and the Champions League","Spreads, totals and goal scorers; other leagues, such as MLS, Liga MX and the Europa League"
+Tennis,Singles on the ATP and WTA tours,"Challenger, ITF and doubles matches, sets, number of games"
+WNBA,"Winner of a game, the title","Spreads, totals, player props"
+Golf,"Winner of a PGA Tour event, the Ryder Cup","Top fives, tens and twenties, leader after the first round, head-to-heads, LIV, the DP World Tour"
+Motor racing,"Winner of a Formula 1 or NASCAR race, the podium in Formula 1, the Indy 500","Season titles, poles, fastest laps, IndyCar races"
+"UFC, boxing, cricket, esports",Nothing,Everything
+Economy and markets,"Fed meetings and the Fed’s rate, CPI, jobs, GDP, gas prices by the month, the S&P 500 and the Nasdaq at the end of the year","Gas prices by the day and week, stock indexes by the day, oil, gold and currencies"
+Crypto,"When Bitcoin gets to $125,000 or $150,000","Bitcoin and Ether by the quarter of an hour, the hour and the day"
+Entertainment and tech,"The main Emmys, the Super Bowl headliner, GPU rental prices, the best AI model of the year","Oscars, Rotten Tomatoes scores, the first song at the Super Bowl, rocket launches"
+"Politics, weather, companies",Nothing,Everything
